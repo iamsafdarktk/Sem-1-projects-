@@ -1,6 +1,5 @@
 # Sem-1-projects-
-it includes all my progrmaming projcts tha ti work on durinf m semester 1
+It includes all my progrmaming projects that i work on during my semester 1
 ---
 
-# name
-safdar khan
+# Safdar Khan
